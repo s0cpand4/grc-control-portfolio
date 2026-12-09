@@ -1,4 +1,0 @@
-Asset ID,Asset Name,IP Address,Role,Critically
-AST-01,Windows Server 2022,192.168.1.100,Application Server / Target ,High
-AST-02,Nessus Scanner,127.0.1,Scanner,N/A
-AST-03,Metasploitable,192.168.1.134,Vulnerable VM,High
