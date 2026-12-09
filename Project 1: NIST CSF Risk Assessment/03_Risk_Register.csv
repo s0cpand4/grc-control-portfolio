@@ -1,0 +1,5 @@
+Risk ID,Vulnerability,Asset,Likelihood (1-5),Impact (1-5),Risk Score (L x I),Rating,Remediation Plan
+SOCP01,Unpatched Windows OS,Windows Server,"5 (Very likely, exploits are public) ",5 (Total system compromise) ,25 (Critical) ,,Apply Microsoft security updates KB5066586 and KB5046615 within 7 days. 
+SOCP02,No MFA on Administrator Accounts ,Windows Server,4 (High) ,5 (Total compromise if password is cracked) ,20 (High) ,,Implement MFA or enforce a 16-character password policy via Group Policy 
+SOCP03,Outdated Splunk Universal Forwarder ,Windows Server,3 (Medium) ,4 (Loss of log visibility) ,12 (Medium) ,,Upgrade Splunk Universal Forwarder to version 10.4.2 or higher. 
+SOCP04,No Backups Configured ,Lab Environment ,4,4 (Data loss) ,16 (High) ,,Configure Veeam or Windows Server Backup to an external drive. 

@@ -1,0 +1,6 @@
+Function,Control Statement,"Score (0, 1, or 2)",Evidence / Notes
+Identify,We maintain a current inventory of all hardware and software assets ,1,"I have a basic list, but it's manual. "
+Protect,We enforce Multi-Factor Authentication (MFA) for all administrative access. ,0,MFA is not enabled in my lab 
+Protect,All operating systems and software are patched within defined SLAs. ,0,Nessus found 72 missing updates. 
+Detect,We continuously monitor system logs for anomalous behavior. ,2,Wazuh is installed and forwarding logs to Splunk 
+Recover,"We maintain offline, encrypted backups of critical data ",0,No backups configured in the lab 
