@@ -1,0 +1,6 @@
+Control ID ,Control Name ,Applicable? ,Justification ,Implementation Status ,Evidence / Reference 
+A.5.15 ,Access Control ,Yes ,Required to protect customer PII and ensure the principle of least privilege. ,Implemented ,01_Access_Control_Policy.docx 
+A.8.8 ,Management of Technical Vulnerabilities ,Yes ,Required to prevent exploitation of known weaknesses in our AWS and Windows infrastructure. ,Implemented ,02_Vulnerability_Management_Policy.docx & Nessus Scan Report 
+A.7.4 ,Physical Security Monitoring ,No ,CloudTech Solutions is a 100% remote company. We do not own or operate any physical offices or data centers. ,Not Applicable ,N/A
+A.5.7 ,Threat Intelligence ,Yes,Required to understand emerging threats that could impact our SaaS platform. ,In Progress ,"Currently evaluating open-source threat feeds (e.g., AlienVault OTX). "
+A.8.11 ,Data Masking ,Yes,Required for our testing environment so developers do not see live customer PII. ,In Progress ,IT is currently building a script to mask database fields in the staging environment. 
